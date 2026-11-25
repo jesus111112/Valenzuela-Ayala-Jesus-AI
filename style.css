@@ -1,0 +1,52 @@
+:root {
+    --primary-dark: #122d4b;
+    --primary-blue: #1e3a5f;
+    --accent-gold: #d4af37;
+    --accent-copper: #b87333;
+    --cream: #f5f1e8;
+    --light-blue: #4a7ba7;
+    --navy: #162838;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Crimson Text', Georgia, serif;
+    background-color: var(--primary-dark);
+    color: var(--cream);
+    line-height: 1.8;
+    overflow-x: hidden;
+}
+
+/* Contraste legible para los enlaces en el menú */
+a {
+    color: var(--accent-gold);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+a:hover,
+a:focus-visible {
+    color: var(--cream);
+    text-decoration: underline;
+}
+
+/* Secciones con altura para notar el desplazamiento */
+section.header {
+    min-height: 75vh;
+    padding: 2rem;
+    background-color: var(--primary-blue);
+    border-top: 1px solid var(--light-blue);
+}
+
+nav ul {
+    list-style: none;      /* Quita las viñetas */
+    display: flex;         /* Coloca los elementos en horizontal */
+    gap: 1.5rem;           /* Espacio entre cada enlace */
+    flex-wrap: wrap;       /* Permite bajar de línea si la pantalla es angosta */
+    align-items: center;
+}

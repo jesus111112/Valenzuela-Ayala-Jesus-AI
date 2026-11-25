@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Mí</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>hola mundo</h1>
+    <nav>
+        <ul>
+            <li><a href="#personal">sobre mi</a></li>
+            <li><a href="#academico">Vida académica</a></li>
+            <li><a href="#proyectos">proyectos personales</a></li>
+            <li><a href="#experiencia">proyectos de programacion</a></li>
+        </ul>
+    </nav>
+
+    <section class="header" id="personal">
+        <div class="contenedor">
+            <h1>funciona?</h1>
+        </div>
+    </section>
+    <section class="header" id="academico">
+        <div class="contenedor">
+            <h1>Hola</h1>
+        </div>
+    </section>
+    <section class="header" id="proyectos">
+        <div class="contenedor">
+            <h1>bacterias</h1>
+        </div>
+    </section>
+    <section class="header" id="experiencia">
+        <div class="contenedor">
+            <h1>una app educativa</h1>
+        </div>
+    </section>
+
+    <script>
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetSection = document.querySelector(targetId);
+                if (targetSection) {
+                    const offsetTop = targetSection.offsetTop - 80;
+                    window.scrollTo({
+                        top: offsetTop,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
