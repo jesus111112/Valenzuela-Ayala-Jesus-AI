@@ -5,8 +5,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sobre Mí</title>
     <link rel="stylesheet" href="style.css">
+
+    <!-- Three.js (para mostrar el modelo 3D de la credencial) -->
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+        }
+    }
+    </script>
 </head>
 <body>
+    <!-- Lienzo donde se dibuja la credencial en 3D (queda fijo y se mueve con el scroll) -->
+    <canvas id="credencial-canvas" aria-hidden="true"></canvas>
+
     <h1>hola mundo</h1>
     <nav>
         <ul>
@@ -54,5 +67,8 @@
             });
         });
     </script>
+
+    <!-- Efecto 3D de la credencial -->
+    <script type="module" src="credencial3d.js"></script>
 </body>
 </html>
